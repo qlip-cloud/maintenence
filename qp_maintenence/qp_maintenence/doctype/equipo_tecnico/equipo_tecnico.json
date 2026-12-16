@@ -63,6 +63,7 @@
    "reqd": 1
   },
   {
+   "allow_on_submit": 1,
    "fetch_from": "id_de_empleado.cell_number",
    "fetch_if_empty": 1,
    "fieldname": "celular",
@@ -194,7 +195,7 @@
    "link_fieldname": "responsable"
   }
  ],
- "modified": "2026-01-26 14:34:19.154115",
+ "modified": "2026-12-04 10:18:20.604134",
  "modified_by": "Administrator",
  "module": "Qp Maintenence",
  "name": "Equipo Tecnico",
